@@ -1,167 +1,175 @@
-Run: 2026-12-02 13:32 UTC
-Feeds: 188  OK: 147  Via Mac: 0  Failed: 41
+Run: 2026-12-03 16:16 UTC
+Feeds: 188  OK: 145  Via Mac: 0  Failed: 43
 
-[445 consecutive] Securities Law Prof Blog
+[446 consecutive] Securities Law Prof Blog
   http://lawprofessors.typepad.com/securities/atom.xml
   http 403
 
-[445 consecutive] Research Seminars - Center for Financial Reporting & Management - Berkeley Haas
+[446 consecutive] Research Seminars - Center for Financial Reporting & Management - Berkeley Haas
   https://politepol.com/fd/E1QzSFkBGr9S.xml
   http 404
 
-[445 consecutive] Finance Workshop | The University of Chicago Booth School of Business
+[446 consecutive] Finance Workshop | The University of Chicago Booth School of Business
   https://politepol.com/fd/gBe3kdJf0wgp.xml
   http 404
 
-[445 consecutive] Finance Research | Robert H. Smith School of Business
+[446 consecutive] Finance Research | Robert H. Smith School of Business
   https://politepol.com/fd/dl1LPP6t8HF2.xml
   http 404
 
-[445 consecutive] Finance Lunch Seminar | The University of Chicago Booth School of Business
+[446 consecutive] Finance Lunch Seminar | The University of Chicago Booth School of Business
   https://politepol.com/fd/hHXt5XkxgisM.xml
   http 404
 
-[445 consecutive] Finance Faculty Seminars | Stanford Graduate School of Business
+[446 consecutive] Finance Faculty Seminars | Stanford Graduate School of Business
   https://politepol.com/fd/bBGUhVO7sR5B.xml
   http 404
 
-[445 consecutive] Columbia Journal of Tax Law
+[446 consecutive] Columbia Journal of Tax Law
   https://journals.library.columbia.edu/index.php/taxlaw/gateway/plugin/WebFeedGatewayPlugin/rss2
   unparseable: <unknown>:2:0: syntax error
 
-[445 consecutive] Business Law Prof Blog
+[446 consecutive] Business Law Prof Blog
   http://lawprofessors.typepad.com/business_law/atom.xml
   http 403
 
-[445 consecutive] Antitrust & Competition Policy Blog
+[446 consecutive] Antitrust & Competition Policy Blog
   http://lawprofessors.typepad.com/antitrustprof_blog/atom.xml
   http 403
 
-[445 consecutive] American Economic Association
+[446 consecutive] American Economic Association
   https://politepol.com/fd/hv5Y2KNrM4KL.xml
   http 404
 
-[445 consecutive] American Economic Association
+[446 consecutive] American Economic Association
   https://politepol.com/fd/fNCTAWmh0tWW.xml
   http 404
 
-[445 consecutive] Accounting Research Workshop Series | Accounting Department
+[446 consecutive] Accounting Research Workshop Series | Accounting Department
   https://politepol.com/fd/rMMlls95Bhe3.xml
   http 404
 
-[445 consecutive] Accounting Faculty Seminars | Stanford Graduate School of Business
+[446 consecutive] Accounting Faculty Seminars | Stanford Graduate School of Business
   https://politepol.com/fd/PTsYeMiSzIB9.xml
   http 404
 
-[323 consecutive] The FinReg Blog
+[324 consecutive] The FinReg Blog
   https://sites.law.duke.edu/thefinregblog/feed/
   http 410
 
-[45 consecutive] Latest Results for Review of Accounting Studies
+[46 consecutive] Latest Results for Review of Accounting Studies
   http://link.springer.com/search.rss?facet-content-type=Article&facet-journal-id=11142&channel-name=Review+of+Accounting+Studies
   unparseable: <unknown>:15:4: not well-formed (invalid token)
 
-[16 consecutive] What's New Under the Sun
+[17 consecutive] What's New Under the Sun
   https://mattsclancy.substack.com/feed
   http 403
 
-[16 consecutive] Weltinnenpolitik
+[17 consecutive] Weltinnenpolitik
   https://weltinnenpolitik.substack.com/feed
   http 403
 
-[16 consecutive] Unevenly Combined Thoughts
+[17 consecutive] Unevenly Combined Thoughts
   https://unevenandcombinedthoughts.substack.com/feed
   http 403
 
-[16 consecutive] The Capitalism and Freedom in the 21st Century Podcast
+[17 consecutive] The Capitalism and Freedom in the 21st Century Podcast
   https://capitalismandfreedom.substack.com/feed
   http 403
 
-[16 consecutive] Sebastian’s Substack
+[17 consecutive] Sebastian’s Substack
   https://sebastiangaliani.substack.com/feed
   http 403
 
-[16 consecutive] Rohit Lamba
+[17 consecutive] Rohit Lamba
   https://rohitlamba.substack.com/feed
   http 403
 
-[16 consecutive] Popular by Design
+[17 consecutive] Popular by Design
   https://alexanderkustov.substack.com/feed
   http 403
 
-[16 consecutive] Plugging the Gap
+[17 consecutive] Plugging the Gap
   https://joshuagans.substack.com/feed
   http 403
 
-[16 consecutive] On the Other Hand...
+[17 consecutive] On the Other Hand...
   https://dwmackenzie.substack.com/feed/
   http 403
 
-[16 consecutive] Macroeconomic Policy Nexus
+[17 consecutive] Macroeconomic Policy Nexus
   https://macroeconomicpolicynexus.substack.com/feed
   http 403
 
-[16 consecutive] Liberty Lens - An Economics Substack
+[17 consecutive] Liberty Lens - An Economics Substack
   https://libertylensecon.substack.com/feed
   http 403
 
-[16 consecutive] Laura Nicolae
+[17 consecutive] Laura Nicolae
   https://lauranicolae.substack.com/feed
   http 403
 
-[16 consecutive] Knowledge Problem
+[17 consecutive] Knowledge Problem
   https://knowledgeproblem.substack.com/feed
   http 403
 
-[16 consecutive] Judgment Calls
+[17 consecutive] Judgment Calls
   https://judgmentcalls.substack.com/feed
   http 403
 
-[16 consecutive] I Blog to Differ
+[17 consecutive] I Blog to Differ
   https://davidrhenderson.substack.com/feed
   http 403
 
-[16 consecutive] Ghosts of Electricity
+[17 consecutive] Ghosts of Electricity
   https://aleximas.substack.com/feed
   http 403
 
-[16 consecutive] Get Down and Shruti
+[17 consecutive] Get Down and Shruti
   https://srajagopalan.substack.com/feed
   http 403
 
-[16 consecutive] Event Study
+[17 consecutive] Event Study
   https://yiqingxu.substack.com/feed
   http 403
 
-[16 consecutive] Empirical Truths
+[17 consecutive] Empirical Truths
   https://empiricaltruths.substack.com/feed
   http 403
 
-[16 consecutive] Economy Class
+[17 consecutive] Economy Class
   https://arjunramani.substack.com/feed
   http 403
 
-[16 consecutive] Data, On Average
+[17 consecutive] Data, On Average
   https://nickchk.substack.com/feed
   http 403
 
-[16 consecutive] Causal Inference: the Remix
+[17 consecutive] Causal Inference: the Remix
   https://causalinf.substack.com/feed
   http 403
 
-[16 consecutive] Carlos Chavez
+[17 consecutive] Carlos Chavez
   https://carloschavezp29.substack.com/feed
   http 403
 
-[16 consecutive] Bioeconomics
+[17 consecutive] Bioeconomics
   https://andresdeloera.substack.com/feed
   http 403
 
-[16 consecutive] Agglomerations
+[17 consecutive] Agglomerations
   https://agglomerations.substack.com/feed
   http 403
 
-[16 consecutive] A Dark Room
+[17 consecutive] A Dark Room
   https://adarkroom.substack.com/feed
+  http 403
+
+[1 consecutive] Articles - Harvard Law Review
+  https://harvardlawreview.org/category/articles/feed/
+  http 403
+
+[1 consecutive] Annual Reviews: Annual Review of Economics: Table of Contents
+  https://www.annualreviews.org/action/showFeed?ui=45mu4&mi=3fndc3&ai=67b7&jc=economics&type=etoc&feed=atom
   http 403
 
